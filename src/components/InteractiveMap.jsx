@@ -97,9 +97,14 @@ export default function InteractiveMap({ lang }) {
               ))}
             </div>
 
-            <button className="mt-10 mx-auto lg:mx-0 w-full sm:w-auto px-8 py-4 bg-primary dark:bg-tech text-white dark:text-black font-sans font-bold rounded-full hover:shadow-lg dark:hover:box-glow transition-all transform hover:-translate-y-1">
+            <a 
+              href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(activeRegion.name + ' Yogyakarta')}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-10 mx-auto lg:mx-0 w-full sm:w-auto inline-block text-center px-8 py-4 bg-primary dark:bg-tech text-white dark:text-black font-sans font-bold rounded-full hover:shadow-lg dark:hover:box-glow transition-all transform hover:-translate-y-1"
+            >
               {content.button.replace('{name}', activeRegion.name)}
-            </button>
+            </a>
           </div>
         </div>
       </div>
