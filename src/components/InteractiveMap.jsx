@@ -29,45 +29,60 @@ export default function InteractiveMap({ lang }) {
             
             <div className="relative aspect-square md:aspect-[4/3] w-full grid grid-cols-3 grid-rows-3 gap-3 md:gap-4 p-4 z-10 transition-all duration-300">
               
+              {/* Sleman (North) */}
               <button 
                 onClick={() => setActiveRegionId('sleman')}
-                className={`col-span-3 row-span-1 rounded-3xl flex items-center justify-center font-serif font-bold text-xl md:text-2xl transition-all duration-300
-                  ${activeRegion.id === 'sleman' ? 'bg-primary text-white border-2 border-accent dark:bg-tech/20 dark:text-tech dark:border-tech box-glow scale-[1.02] z-10' : 'bg-gray-100 text-gray-500 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-400 hover:scale-[1.02]'}`}
+                style={{ backgroundImage: `url(${data.find(r => r.id === 'sleman').img})` }}
+                className={`group relative overflow-hidden bg-cover bg-center col-span-3 row-span-1 rounded-3xl flex flex-col items-center justify-end pb-6 font-serif font-bold text-xl md:text-2xl transition-all duration-300
+                  ${activeRegion.id === 'sleman' ? 'border-2 border-accent dark:border-tech box-glow scale-[1.02] z-10' : 'hover:scale-[1.02]'}`}
               >
-                Sleman
+                <div className={`absolute inset-0 transition-colors ${activeRegion.id === 'sleman' ? 'bg-primary/40 dark:bg-black/40' : 'bg-black/60 group-hover:bg-black/40'}`}></div>
+                <span className="relative z-10 text-white drop-shadow-md">Sleman</span>
               </button>
 
+              {/* Kulon Progo (West) */}
               <button 
                 onClick={() => setActiveRegionId('kulonprogo')}
-                className={`col-span-1 row-span-1 rounded-3xl flex items-center justify-center font-serif font-bold text-lg md:text-xl transition-all duration-300
-                  ${activeRegion.id === 'kulonprogo' ? 'bg-primary text-white border-2 border-accent dark:bg-tech/20 dark:text-tech dark:border-tech box-glow scale-[1.02] z-10' : 'bg-gray-100 text-gray-500 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-400 hover:scale-[1.02]'}`}
+                style={{ backgroundImage: `url(${data.find(r => r.id === 'kulonprogo').img})` }}
+                className={`group relative overflow-hidden bg-cover bg-center col-span-1 row-span-1 rounded-3xl flex flex-col items-center justify-end pb-6 font-serif font-bold text-lg md:text-xl transition-all duration-300
+                  ${activeRegion.id === 'kulonprogo' ? 'border-2 border-accent dark:border-tech box-glow scale-[1.02] z-10' : 'hover:scale-[1.02]'}`}
               >
-                Kulon Pr.
+                <div className={`absolute inset-0 transition-colors ${activeRegion.id === 'kulonprogo' ? 'bg-primary/40 dark:bg-black/40' : 'bg-black/60 group-hover:bg-black/40'}`}></div>
+                <span className="relative z-10 text-white drop-shadow-md">Kulon Pr.</span>
               </button>
 
+              {/* Kota Jogja (Center) */}
               <button 
                 onClick={() => setActiveRegionId('kota')}
-                className={`col-span-1 row-span-1 border-4 border-dashed rounded-full flex flex-col items-center justify-center font-serif font-black text-xl md:text-2xl transition-all duration-300 relative
-                  ${activeRegion.id === 'kota' ? 'border-accent bg-accent/10 text-primary dark:border-tech dark:bg-tech/10 dark:text-tech' : 'border-gray-300 text-gray-600 dark:border-gray-700 dark:text-gray-300 hover:border-primary dark:hover:border-white hover:scale-105'}`}
+                style={{ backgroundImage: `url(${data.find(r => r.id === 'kota').img})` }}
+                className={`group relative overflow-hidden bg-cover bg-center col-span-1 row-span-1 border-4 border-dashed rounded-full flex flex-col items-center justify-end pb-6 font-serif font-bold text-xl md:text-2xl transition-all duration-300
+                  ${activeRegion.id === 'kota' ? 'border-accent dark:border-tech z-10' : 'border-gray-500 hover:scale-105'}`}
               >
-                <span>Kota</span>
+                <div className={`absolute inset-0 transition-colors ${activeRegion.id === 'kota' ? 'bg-primary/40 dark:bg-black/40' : 'bg-black/60 group-hover:bg-black/40'}`}></div>
+                <span className="relative z-10 text-white drop-shadow-md">Kota</span>
                 {activeRegion.id === 'kota' && <span className="absolute -inset-1 rounded-full border border-tech animate-ping opacity-20"></span>}
               </button>
 
+              {/* Gunungkidul (East) */}
               <button 
                 onClick={() => setActiveRegionId('gunungkidul')}
-                className={`col-span-1 row-span-2 rounded-3xl flex flex-col justify-center items-center font-serif font-bold text-lg md:text-xl transition-all duration-300
-                  ${activeRegion.id === 'gunungkidul' ? 'bg-primary text-white border-2 border-accent dark:bg-tech/20 dark:text-tech dark:border-tech box-glow scale-[1.02] z-10' : 'bg-gray-100 text-gray-500 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-400 hover:scale-[1.02]'}`}
+                style={{ backgroundImage: `url(${data.find(r => r.id === 'gunungkidul').img})` }}
+                className={`group relative overflow-hidden bg-cover bg-center col-span-1 row-span-2 rounded-3xl flex flex-col items-center justify-end pb-6 font-serif font-bold text-lg md:text-xl transition-all duration-300
+                  ${activeRegion.id === 'gunungkidul' ? 'border-2 border-accent dark:border-tech box-glow scale-[1.02] z-10' : 'hover:scale-[1.02]'}`}
               >
-                <div style={{ writingMode: 'vertical-rl', transform: 'rotate(180deg)' }}>Gunungkidul</div>
+                <div className={`absolute inset-0 transition-colors ${activeRegion.id === 'gunungkidul' ? 'bg-primary/40 dark:bg-black/40' : 'bg-black/60 group-hover:bg-black/40'}`}></div>
+                <span className="relative z-10 text-white drop-shadow-md block w-full text-center">Gunung kidul</span>
               </button>
 
+              {/* Bantul (South) */}
               <button 
                 onClick={() => setActiveRegionId('bantul')}
-                className={`col-span-2 row-span-1 rounded-3xl flex items-center justify-center font-serif font-bold text-xl md:text-2xl transition-all duration-300
-                  ${activeRegion.id === 'bantul' ? 'bg-primary text-white border-2 border-accent dark:bg-tech/20 dark:text-tech dark:border-tech box-glow scale-[1.02] z-10' : 'bg-gray-100 text-gray-500 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-400 hover:scale-[1.02]'}`}
+                style={{ backgroundImage: `url(${data.find(r => r.id === 'bantul').img})` }}
+                className={`group relative overflow-hidden bg-cover bg-center col-span-2 row-span-1 rounded-3xl flex flex-col items-center justify-end pb-6 font-serif font-bold text-xl md:text-2xl transition-all duration-300
+                  ${activeRegion.id === 'bantul' ? 'border-2 border-accent dark:border-tech box-glow scale-[1.02] z-10' : 'hover:scale-[1.02]'}`}
               >
-                Bantul
+                <div className={`absolute inset-0 transition-colors ${activeRegion.id === 'bantul' ? 'bg-primary/40 dark:bg-black/40' : 'bg-black/60 group-hover:bg-black/40'}`}></div>
+                <span className="relative z-10 text-white drop-shadow-md">Bantul</span>
               </button>
             </div>
           </div>

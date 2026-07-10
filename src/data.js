@@ -64,17 +64,17 @@ export const destinationsData = {
 
 export const regionsData = {
   EN: [
-    { id: "kota", name: "Kota Yogyakarta", highlights: ["Malioboro Tech Hubs", "JSS Smart Command Center", "Keraton"] },
-    { id: "sleman", name: "Sleman", highlights: ["Startup Incubators", "UGM Research Park", "Prambanan"] },
-    { id: "bantul", name: "Bantul", highlights: ["Creative Econ Hubs", "Digital Craft Villages", "Parangtritis"] },
-    { id: "gunungkidul", name: "Gunungkidul", highlights: ["Eco-Tourism Tech", "Smart Beaches", "Geopark"] },
-    { id: "kulonprogo", name: "Kulon Progo", highlights: ["Aerotropolis YIA", "Smart Agro-industry", "Menoreh Hills"] }
+    { id: "kota", name: "Kota Yogyakarta", highlights: ["Malioboro Tech Hubs", "JSS Smart Command Center", "Keraton"], img: "/images/kota_region.png" },
+    { id: "sleman", name: "Sleman", highlights: ["Startup Incubators", "UGM Research Park", "Prambanan"], img: "/images/sleman_region.png" },
+    { id: "bantul", name: "Bantul", highlights: ["Creative Econ Hubs", "Digital Craft Villages", "Parangtritis"], img: "/images/bantul_region.png" },
+    { id: "gunungkidul", name: "Gunung kidul", highlights: ["Eco-Tourism Tech", "Smart Beaches", "Geopark"], img: "/images/gunungkidul_region.png" },
+    { id: "kulonprogo", name: "Kulon Progo", highlights: ["Aerotropolis YIA", "Smart Agro-industry", "Menoreh Hills"], img: "https://images.unsplash.com/photo-1542224566-6e85f2e6772f?auto=format&fit=crop&q=80&w=600" }
   ],
   ID: [
-    { id: "kota", name: "Kota Yogyakarta", highlights: ["Pusat Teknologi Malioboro", "Pusat Komando JSS", "Kawasan Keraton"] },
-    { id: "sleman", name: "Sleman", highlights: ["Inkubator Startup", "Taman Riset UGM", "Candi Prambanan"] },
-    { id: "bantul", name: "Bantul", highlights: ["Pusat Ekonomi Kreatif", "Desa Kerajinan Digital", "Pantai Parangtritis"] },
-    { id: "gunungkidul", name: "Gunungkidul", highlights: ["Teknologi Ekowisata", "Pantai Cerdas", "Taman Bumi Geopark"] },
-    { id: "kulonprogo", name: "Kulon Progo", highlights: ["Kota Aerotropolis YIA", "Agro-industri Pintar", "Perbukitan Menoreh"] }
+    { id: "kota", name: "Kota Yogyakarta", highlights: ["Pusat Teknologi Malioboro", "Pusat Komando JSS", "Kawasan Keraton"], img: "/images/kota_region.png" },
+    { id: "sleman", name: "Sleman", highlights: ["Inkubator Startup", "Taman Riset UGM", "Candi Prambanan"], img: "/images/sleman_region.png" },
+    { id: "bantul", name: "Bantul", highlights: ["Pusat Ekonomi Kreatif", "Desa Kerajinan Digital", "Pantai Parangtritis"], img: "/images/bantul_region.png" },
+    { id: "gunungkidul", name: "Gunungkidul", highlights: ["Teknologi Ekowisata", "Pantai Cerdas", "Taman Bumi Geopark"], img: "/images/gunungkidul_region.png" },
+    { id: "kulonprogo", name: "Kulon Progo", highlights: ["Kota Aerotropolis YIA", "Agro-industri Pintar", "Perbukitan Menoreh"], img: "https://images.unsplash.com/photo-1542224566-6e85f2e6772f?auto=format&fit=crop&q=80&w=600" }
   ]
 };
