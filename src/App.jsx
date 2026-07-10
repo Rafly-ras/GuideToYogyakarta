@@ -8,10 +8,28 @@ import DestinationGuide from './components/DestinationGuide';
 import InteractiveMap from './components/InteractiveMap';
 import SmartCity from './components/SmartCity';
 import Footer from './components/Footer';
+import LoadingScreen from './components/LoadingScreen';
 
 function App() {
+  const [showLoading, setShowLoading] = useState(true);
+  const [isFading, setIsFading] = useState(false);
   const [darkMode, setDarkMode] = useState(false);
   const [lang, setLang] = useState('EN'); // Elevated language state
+
+  useEffect(() => {
+    // Start fading out after 2 seconds
+    const fadeTimer = setTimeout(() => {
+      setIsFading(true);
+    }, 2000);
+    // Fully remove from DOM after 2.7 seconds to let the transition finish
+    const removeTimer = setTimeout(() => {
+      setShowLoading(false);
+    }, 2700);
+    return () => {
+      clearTimeout(fadeTimer);
+      clearTimeout(removeTimer);
+    };
+  }, []);
 
   useEffect(() => {
     if (darkMode) {
@@ -22,21 +40,25 @@ function App() {
   }, [darkMode]);
 
   return (
-    <div className={`min-h-screen font-sans ${darkMode ? 'dark' : ''}`}>
-      <Navbar darkMode={darkMode} setDarkMode={setDarkMode} lang={lang} setLang={setLang} />
+    <>
+      {showLoading && <LoadingScreen isFading={isFading} />}
       
-      <main>
-        <Hero lang={lang} />
-        <HistoryTimeline lang={lang} />
-        <CultureGrid lang={lang} />
-        <CulinaryShowcase lang={lang} />
-        <DestinationGuide lang={lang} />
-        <InteractiveMap lang={lang} />
-        <SmartCity lang={lang} />
-      </main>
+      <div className={`min-h-screen font-sans ${darkMode ? 'dark' : ''} ${showLoading ? 'h-screen overflow-hidden' : ''}`}>
+        <Navbar darkMode={darkMode} setDarkMode={setDarkMode} lang={lang} setLang={setLang} />
+        
+        <main>
+          <Hero lang={lang} />
+          <HistoryTimeline lang={lang} />
+          <CultureGrid lang={lang} />
+          <CulinaryShowcase lang={lang} />
+          <DestinationGuide lang={lang} />
+          <InteractiveMap lang={lang} />
+          <SmartCity lang={lang} />
+        </main>
 
-      <Footer lang={lang} />
-    </div>
+        <Footer lang={lang} />
+      </div>
+    </>
   );
 }
 
