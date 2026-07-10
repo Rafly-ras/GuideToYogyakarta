@@ -7,7 +7,7 @@ export const t = {
       destinations: 'Destinations',
       smartCity: 'Smart City',
       lightMode: 'Light Mode',
-      techMode: 'Tech Mode'
+      techMode: 'Light Mode'
     },
     hero: {
       welcome: 'Welcome to Guide To Yogyakarta',

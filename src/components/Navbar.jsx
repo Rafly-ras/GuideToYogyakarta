@@ -54,7 +54,7 @@ export default function Navbar({ darkMode, setDarkMode, lang, setLang }) {
               <button 
                 onClick={() => setDarkMode(!darkMode)}
                 className={`p-2 rounded-full transition-colors ${isScrolled ? 'bg-primary/10 text-primary dark:bg-gray-800 dark:text-tech' : 'bg-white/20 text-white hover:bg-white/30 backdrop-blur-sm'}`}
-                title="Toggle Dark/Tech Mode"
+                title="Toggle Dark/Light Mode"
               >
                 {darkMode ? <Sun size={18} /> : <Moon size={18} />}
               </button>
@@ -63,19 +63,32 @@ export default function Navbar({ darkMode, setDarkMode, lang, setLang }) {
 
           {/* Mobile menu button */}
           <div className="md:hidden flex items-center">
-            <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} className={`${isScrolled ? 'text-primary dark:text-gray-100' : 'text-white'}`}>
-              {mobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+            <button 
+              onClick={() => setMobileMenuOpen(!mobileMenuOpen)} 
+              className={`relative w-8 h-8 flex items-center justify-center transition-colors ${isScrolled ? 'text-primary dark:text-gray-100' : 'text-white'}`}
+              aria-label="Toggle menu"
+            >
+              <span className={`absolute transition-all duration-300 transform ${mobileMenuOpen ? 'rotate-90 opacity-0 scale-50' : 'rotate-0 opacity-100 scale-100'}`}>
+                <Menu size={28} />
+              </span>
+              <span className={`absolute transition-all duration-300 transform ${mobileMenuOpen ? 'rotate-0 opacity-100 scale-100' : '-rotate-90 opacity-0 scale-50'}`}>
+                <X size={28} />
+              </span>
             </button>
           </div>
         </div>
       </div>
 
       {/* Mobile Menu */}
-      {mobileMenuOpen && (
-        <div className="md:hidden bg-bg dark:bg-darkcard border-t border-gray-200 dark:border-gray-800 shadow-xl">
+      <div 
+        className={`md:hidden overflow-hidden transition-all duration-500 ease-in-out ${
+          mobileMenuOpen ? 'max-h-[500px] opacity-100' : 'max-h-0 opacity-0'
+        }`}
+      >
+        <div className="bg-bg dark:bg-darkcard border-t border-gray-200 dark:border-gray-800 shadow-xl transform origin-top transition-transform duration-500">
           <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
             {navLinks.map((link) => (
-              <a key={link.name} href={link.href} onClick={() => setMobileMenuOpen(false)} className="block px-3 py-2 rounded-md text-base font-medium text-primary dark:text-gray-300 hover:text-accent hover:bg-primary/5">
+              <a key={link.name} href={link.href} onClick={() => setMobileMenuOpen(false)} className="block px-3 py-2 rounded-md text-base font-medium text-primary dark:text-gray-300 hover:text-accent hover:bg-primary/5 transition-colors">
                 {link.name}
               </a>
             ))}
@@ -83,13 +96,13 @@ export default function Navbar({ darkMode, setDarkMode, lang, setLang }) {
               <button onClick={() => setLang(lang === 'EN' ? 'ID' : 'EN')} className="flex items-center gap-2 font-sans font-bold text-primary dark:text-gray-300">
                 <Globe size={20} /> {lang}
               </button>
-              <button onClick={() => setDarkMode(!darkMode)} className="flex items-center gap-2 p-2 bg-gray-100 dark:bg-gray-800 rounded-lg text-primary dark:text-tech">
+              <button onClick={() => setDarkMode(!darkMode)} className="flex items-center gap-2 p-2 bg-gray-100 dark:bg-gray-800 rounded-lg text-primary dark:text-tech transition-colors">
                 {darkMode ? <><Sun size={20} /> {navTranslations.lightMode}</> : <><Moon size={20} /> {navTranslations.techMode}</>}
               </button>
             </div>
           </div>
         </div>
-      )}
+      </div>
     </nav>
   );
 }
