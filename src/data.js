@@ -15,16 +15,16 @@ export const historyData = {
 
 export const cultureData = {
   EN: [
-    { id: "keraton", title: "Keraton Yogyakarta", description: "The cultural heart and spiritual center where the Sultan resides.", img: "https://images.unsplash.com/photo-1604928148816-1f9e2edb9be4?auto=format&fit=crop&q=80&w=800" },
-    { id: "wayang", title: "Wayang Kulit", description: "Traditional shadow puppetry conveying epic tales and moral philosophy.", img: "https://images.unsplash.com/photo-1628178877114-16f5c53f7c46?auto=format&fit=crop&q=80&w=800" },
-    { id: "batik", title: "Batik Sekar Jagad", description: "Intricate textiles symbolizing the beauty and diversity of the world.", img: "https://images.unsplash.com/photo-1619864706509-fcfaf97bd5a6?auto=format&fit=crop&q=80&w=800" },
-    { id: "sekaten", title: "Sekaten Festival", description: "A week-long Islamic festival marked by the playing of sacred gamelan.", img: "https://images.unsplash.com/photo-1678168270546-b186b8cff9a4?auto=format&fit=crop&q=80&w=800" }
+    { id: "keraton", title: "Keraton Yogyakarta", description: "The cultural heart and spiritual center where the Sultan resides.", img: "/images/culture_keraton.png" },
+    { id: "wayang", title: "Wayang Kulit", description: "Traditional shadow puppetry conveying epic tales and moral philosophy.", img: "/images/culture_wayang.png" },
+    { id: "batik", title: "Batik Sekar Jagad", description: "Intricate textiles symbolizing the beauty and diversity of the world.", img: "/images/culture_batik.png" },
+    { id: "sekaten", title: "Sekaten Festival", description: "A week-long Islamic festival marked by the playing of sacred gamelan.", img: "/images/culture_sekaten.png" }
   ],
   ID: [
-    { id: "keraton", title: "Keraton Yogyakarta", description: "Pusat budaya dan spiritual di mana Sultan bertahta.", img: "https://images.unsplash.com/photo-1604928148816-1f9e2edb9be4?auto=format&fit=crop&q=80&w=800" },
-    { id: "wayang", title: "Wayang Kulit", description: "Kesenian boneka bayang tradisional yang menyampaikan kisah epik dan filosofi moral.", img: "https://images.unsplash.com/photo-1628178877114-16f5c53f7c46?auto=format&fit=crop&q=80&w=800" },
-    { id: "batik", title: "Batik Sekar Jagad", description: "Tekstil rumit yang melambangkan keindahan dan keragaman dunia.", img: "https://images.unsplash.com/photo-1619864706509-fcfaf97bd5a6?auto=format&fit=crop&q=80&w=800" },
-    { id: "sekaten", title: "Festival Sekaten", description: "Festival Islam selama seminggu yang ditandai dengan tabuhan gamelan suci.", img: "https://images.unsplash.com/photo-1678168270546-b186b8cff9a4?auto=format&fit=crop&q=80&w=800" }
+    { id: "keraton", title: "Keraton Yogyakarta", description: "Pusat budaya dan spiritual di mana Sultan bertahta.", img: "/images/culture_keraton.png" },
+    { id: "wayang", title: "Wayang Kulit", description: "Kesenian boneka bayang tradisional yang menyampaikan kisah epik dan filosofi moral.", img: "/images/culture_wayang.png" },
+    { id: "batik", title: "Batik Sekar Jagad", description: "Tekstil rumit yang melambangkan keindahan dan keragaman dunia.", img: "/images/culture_batik.png" },
+    { id: "sekaten", title: "Festival Sekaten", description: "Festival Islam selama seminggu yang ditandai dengan tabuhan gamelan suci.", img: "/images/culture_sekaten.png" }
   ]
 };
 

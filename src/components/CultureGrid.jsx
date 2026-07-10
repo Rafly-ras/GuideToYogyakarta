@@ -67,9 +67,14 @@ export default function CultureGrid({ lang }) {
                 <br/><br/>
                 {content.fullContent}
               </p>
-              <button className="self-start px-6 py-2 bg-primary dark:bg-tech/20 text-white dark:text-tech rounded-lg font-sans font-medium hover:bg-opacity-90 dark:hover:bg-tech/30 transition-colors">
+              <a 
+                href={`https://www.google.com/search?q=${encodeURIComponent(activeModal.title + ' Yogyakarta')}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="self-start px-6 py-2 bg-primary dark:bg-tech/20 text-white dark:text-tech rounded-lg font-sans font-medium hover:bg-opacity-90 dark:hover:bg-tech/30 transition-colors inline-block text-center"
+              >
                 {content.exploreFull}
-              </button>
+              </a>
             </div>
           </div>
         </div>
