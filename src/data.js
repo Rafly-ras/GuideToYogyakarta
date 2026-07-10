@@ -45,20 +45,20 @@ export const culinaryData = {
 
 export const destinationsData = {
   EN: [
-    { id: "prambanan", name: "Prambanan Temple", category: "Historical & Cultural", img: "https://images.unsplash.com/photo-1577717903273-02f5a89f9de6?auto=format&fit=crop&q=80&w=800" },
-    { id: "parangtritis", name: "Parangtritis Beach", category: "Nature & Adventure", img: "https://images.unsplash.com/photo-1565552319086-4f4ff6cd68b6?auto=format&fit=crop&q=80&w=800" },
-    { id: "malioboro", name: "Malioboro Street", category: "Shopping & Modern", img: "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&q=80&w=800" },
-    { id: "heha", name: "Heha Sky View", category: "Nature & Adventure", img: "https://images.unsplash.com/photo-1582650508518-971c26f04128?auto=format&fit=crop&q=80&w=800" },
-    { id: "museum_sonobudoyo", name: "Sonobudoyo Museum", category: "Historical & Cultural", img: "https://images.unsplash.com/photo-1628178877114-16f5c53f7c46?auto=format&fit=crop&q=80&w=800" },
-    { id: "ambarrukmo", name: "Ambarrukmo Plaza", category: "Shopping & Modern", img: "https://images.unsplash.com/photo-1621251347644-8d4af728637c?auto=format&fit=crop&q=80&w=800" }
+    { id: "prambanan", name: "Prambanan Temple", category: "Historical & Cultural", img: "/images/sleman_region.png" },
+    { id: "parangtritis", name: "Parangtritis Beach", category: "Nature & Adventure", img: "/images/bantul_region.png" },
+    { id: "malioboro", name: "Malioboro Street", category: "Shopping & Modern", img: "/images/kota_region.png" },
+    { id: "heha", name: "Heha Sky View", category: "Nature & Adventure", img: "/images/dest_heha.png" },
+    { id: "museum_sonobudoyo", name: "Sonobudoyo Museum", category: "Historical & Cultural", img: "/images/dest_museum.png" },
+    { id: "ambarrukmo", name: "Ambarrukmo Plaza", category: "Shopping & Modern", img: "/images/dest_ambarrukmo.png" }
   ],
   ID: [
-    { id: "prambanan", name: "Candi Prambanan", category: "Sejarah & Budaya", img: "https://images.unsplash.com/photo-1577717903273-02f5a89f9de6?auto=format&fit=crop&q=80&w=800" },
-    { id: "parangtritis", name: "Pantai Parangtritis", category: "Alam & Petualangan", img: "https://images.unsplash.com/photo-1565552319086-4f4ff6cd68b6?auto=format&fit=crop&q=80&w=800" },
-    { id: "malioboro", name: "Jalan Malioboro", category: "Belanja & Modern", img: "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&q=80&w=800" },
-    { id: "heha", name: "Heha Sky View", category: "Alam & Petualangan", img: "https://images.unsplash.com/photo-1582650508518-971c26f04128?auto=format&fit=crop&q=80&w=800" },
-    { id: "museum_sonobudoyo", name: "Museum Sonobudoyo", category: "Sejarah & Budaya", img: "https://images.unsplash.com/photo-1628178877114-16f5c53f7c46?auto=format&fit=crop&q=80&w=800" },
-    { id: "ambarrukmo", name: "Plaza Ambarrukmo", category: "Belanja & Modern", img: "https://images.unsplash.com/photo-1621251347644-8d4af728637c?auto=format&fit=crop&q=80&w=800" }
+    { id: "prambanan", name: "Candi Prambanan", category: "Sejarah & Budaya", img: "/images/sleman_region.png" },
+    { id: "parangtritis", name: "Pantai Parangtritis", category: "Alam & Petualangan", img: "/images/bantul_region.png" },
+    { id: "malioboro", name: "Jalan Malioboro", category: "Belanja & Modern", img: "/images/kota_region.png" },
+    { id: "heha", name: "Heha Sky View", category: "Alam & Petualangan", img: "/images/dest_heha.png" },
+    { id: "museum_sonobudoyo", name: "Museum Sonobudoyo", category: "Sejarah & Budaya", img: "/images/dest_museum.png" },
+    { id: "ambarrukmo", name: "Plaza Ambarrukmo", category: "Belanja & Modern", img: "/images/dest_ambarrukmo.png" }
   ]
 };
 

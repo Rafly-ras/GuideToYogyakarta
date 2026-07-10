@@ -1,7 +1,7 @@
 import React, { useState, useMemo } from 'react';
 import { destinationsData } from '../data';
 import { t } from '../locales';
-import { MapPin } from 'lucide-react';
+import { MapPin, X } from 'lucide-react';
 
 export default function DestinationGuide({ lang }) {
   const content = t[lang].destinations;
@@ -9,6 +9,7 @@ export default function DestinationGuide({ lang }) {
   
   // The first category is "All" / "Semua"
   const [activeCategoryIndex, setActiveCategoryIndex] = useState(0);
+  const [activeModal, setActiveModal] = useState(null);
 
   const data = destinationsData[lang];
 
@@ -52,6 +53,7 @@ export default function DestinationGuide({ lang }) {
           {filteredDestinations.map(dest => (
             <div 
               key={dest.id}
+              onClick={() => setActiveModal(dest)}
               className="group relative rounded-3xl overflow-hidden shadow-md cursor-pointer animate-in fade-in slide-in-from-bottom-4 duration-500"
             >
               <div className="aspect-[4/3] overflow-hidden">
@@ -85,6 +87,40 @@ export default function DestinationGuide({ lang }) {
           </div>
         )}
       </div>
+
+      {activeModal && (
+        <div className="fixed inset-0 z-[100] flex items-center justify-center px-4">
+          <div className="absolute inset-0 bg-black/60 backdrop-blur-sm" onClick={() => setActiveModal(null)}></div>
+          <div className="relative bg-bg dark:bg-darkcard w-full max-w-2xl rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row transform transition-all animate-in fade-in zoom-in duration-300">
+            <button 
+              onClick={() => setActiveModal(null)}
+              className="absolute top-4 right-4 z-10 w-8 h-8 flex items-center justify-center bg-black/20 hover:bg-black/40 text-white rounded-full backdrop-blur-md transition-colors"
+            >
+              <X size={20} />
+            </button>
+            <div className="md:w-1/2 h-64 md:h-auto relative">
+              <img src={activeModal.img} alt={activeModal.name} className="w-full h-full object-cover" />
+              <div className="absolute inset-0 bg-gradient-to-r from-transparent to-bg/20 dark:to-darkcard/20 md:to-bg md:dark:to-darkcard"></div>
+            </div>
+            <div className="p-8 md:w-1/2 flex flex-col justify-center">
+              <h3 className="text-3xl font-serif font-bold text-primary dark:text-accent mb-4">{activeModal.name}</h3>
+              <p className="text-gray-600 dark:text-gray-300 font-sans mb-6 leading-relaxed">
+                <span className="font-semibold">{activeModal.category}</span> - {content.region}
+                <br/><br/>
+                {t[lang].culture.fullContent}
+              </p>
+              <a 
+                href={`https://www.google.com/search?q=${encodeURIComponent(activeModal.name + ' Yogyakarta')}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="self-start px-6 py-2 bg-primary dark:bg-tech/20 text-white dark:text-tech rounded-lg font-sans font-medium hover:bg-opacity-90 dark:hover:bg-tech/30 transition-colors inline-block text-center"
+              >
+                {t[lang].culture.exploreFull}
+              </a>
+            </div>
+          </div>
+        </div>
+      )}
     </section>
   );
 }
