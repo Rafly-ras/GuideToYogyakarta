@@ -1,5 +1,5 @@
 import React from 'react';
-import { MessageCircle, Globe, Camera, MapPin, Mail, Phone } from 'lucide-react';
+import { MapPin, Mail, Phone } from 'lucide-react';
 import { t } from '../locales';
 
 export default function Footer({ lang }) {
@@ -23,17 +23,6 @@ export default function Footer({ lang }) {
             <p className="text-gray-400 font-sans text-sm mb-6 leading-relaxed">
               {content.desc}
             </p>
-            <div className="flex gap-4">
-              <a href="#" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white hover:bg-accent hover:border-accent dark:hover:bg-tech dark:hover:border-tech dark:hover:text-black transition-all">
-                <MessageCircle size={18} />
-              </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white hover:bg-accent hover:border-accent dark:hover:bg-tech dark:hover:border-tech dark:hover:text-black transition-all">
-                <Globe size={18} />
-              </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white hover:bg-accent hover:border-accent dark:hover:bg-tech dark:hover:border-tech dark:hover:text-black transition-all">
-                <Camera size={18} />
-              </a>
-            </div>
           </div>
 
           <div className="md:col-span-1">
