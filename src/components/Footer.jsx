@@ -56,8 +56,8 @@ export default function Footer({ lang }) {
 
         </div>
 
-        <div className="pt-8 border-t border-white/10 dark:border-tech/20 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-gray-500 font-sans text-sm">
+        <div className="pt-10 pb-4 border-t border-white/10 dark:border-tech/20 flex flex-col md:flex-row justify-between items-center gap-6 md:gap-4 text-center md:text-left">
+          <p className="text-gray-500 font-sans text-sm md:max-w-md px-4 md:px-0 leading-relaxed">
             {content.rights}
           </p>
           <div className="flex gap-6 text-sm font-sans text-gray-500">

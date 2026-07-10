@@ -1,6 +1,7 @@
 export const t = {
   EN: {
     nav: {
+      home: 'Home',
       history: 'History',
       culture: 'Culture',
       culinary: 'Culinary',
@@ -76,6 +77,7 @@ export const t = {
   },
   ID: {
     nav: {
+      home: 'Beranda',
       history: 'Sejarah',
       culture: 'Budaya',
       culinary: 'Kuliner',

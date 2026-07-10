@@ -2,7 +2,7 @@ import React from 'react';
 import { ChevronDown } from 'lucide-react';
 import { t } from '../locales';
 
-export default function Hero({ lang }) {
+export default function Hero({ lang, onExplore }) {
   const content = t[lang].hero;
 
   return (
@@ -29,17 +29,19 @@ export default function Hero({ lang }) {
           {content.subtitle}
         </p>
         
-        <a href="#history" className="group relative inline-flex items-center justify-center px-8 py-4 font-sans font-bold text-black bg-accent rounded-full overflow-hidden transition-all hover:scale-105 hover:box-glow">
+        <button onClick={onExplore} className="group relative inline-flex items-center justify-center px-8 py-4 font-sans font-bold text-black bg-accent rounded-full overflow-hidden transition-all hover:scale-105 hover:box-glow focus:outline-none">
           <div className="absolute inset-0 w-full h-full bg-gradient-to-r from-accent via-yellow-300 to-accent opacity-0 group-hover:opacity-100 transition-opacity"></div>
           <span className="relative z-10">{content.explore}</span>
-        </a>
+        </button>
       </div>
 
-      <div className="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center animate-bounce">
-        <span className="text-white/70 text-xs uppercase tracking-widest mb-2 font-sans">{content.scroll}</span>
-        <a href="#history" className="text-white/80 hover:text-accent transition-colors">
-          <ChevronDown size={32} />
-        </a>
+      <div className="absolute bottom-10 inset-x-0 flex justify-center">
+        <div className="flex flex-col items-center animate-bounce">
+          <span className="text-white/70 text-xs uppercase tracking-widest mb-2 font-sans">{content.scroll}</span>
+          <button onClick={onExplore} className="text-white/80 hover:text-accent transition-colors focus:outline-none">
+            <ChevronDown size={32} />
+          </button>
+        </div>
       </div>
     </div>
   );

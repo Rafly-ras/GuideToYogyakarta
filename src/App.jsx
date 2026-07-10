@@ -15,6 +15,7 @@ function App() {
   const [isFading, setIsFading] = useState(false);
   const [darkMode, setDarkMode] = useState(false);
   const [lang, setLang] = useState('EN'); // Elevated language state
+  const [activeTab, setActiveTab] = useState('home'); // Controls which section is visible
 
   useEffect(() => {
     // Start fading out after 2 seconds
@@ -43,17 +44,38 @@ function App() {
     <>
       {showLoading && <LoadingScreen isFading={isFading} />}
       
-      <div className={`min-h-screen font-sans overflow-x-hidden w-full ${darkMode ? 'dark' : ''} ${showLoading ? 'h-screen overflow-hidden' : ''}`}>
-        <Navbar darkMode={darkMode} setDarkMode={setDarkMode} lang={lang} setLang={setLang} />
+      <div className={`min-h-screen font-sans overflow-x-hidden w-full flex flex-col ${darkMode ? 'dark' : ''} ${showLoading ? 'h-screen overflow-hidden' : ''}`}>
+        <Navbar 
+          darkMode={darkMode} setDarkMode={setDarkMode} 
+          lang={lang} setLang={setLang} 
+          activeTab={activeTab} setActiveTab={setActiveTab} 
+        />
         
-        <main>
-          <Hero lang={lang} />
-          <HistoryTimeline lang={lang} />
-          <CultureGrid lang={lang} />
-          <CulinaryShowcase lang={lang} />
-          <DestinationGuide lang={lang} />
-          <InteractiveMap lang={lang} />
-          <SmartCity lang={lang} />
+        <main className="flex-grow">
+          {activeTab === 'home' && (
+            <>
+              <Hero lang={lang} onExplore={() => {
+                const el = document.getElementById('history');
+                if (el) el.scrollIntoView({ behavior: 'smooth' });
+              }} />
+              <HistoryTimeline lang={lang} />
+              <CultureGrid lang={lang} />
+              <CulinaryShowcase lang={lang} />
+              <DestinationGuide lang={lang} />
+              <InteractiveMap lang={lang} />
+              <SmartCity lang={lang} />
+            </>
+          )}
+          {activeTab === 'history' && <HistoryTimeline lang={lang} />}
+          {activeTab === 'culture' && <CultureGrid lang={lang} />}
+          {activeTab === 'culinary' && <CulinaryShowcase lang={lang} />}
+          {activeTab === 'destinations' && <DestinationGuide lang={lang} />}
+          {activeTab === 'smartcity' && (
+            <>
+              <InteractiveMap lang={lang} />
+              <SmartCity lang={lang} />
+            </>
+          )}
         </main>
 
         <Footer lang={lang} />
