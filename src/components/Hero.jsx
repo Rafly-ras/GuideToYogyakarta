@@ -1,0 +1,46 @@
+import React from 'react';
+import { ChevronDown } from 'lucide-react';
+import { t } from '../locales';
+
+export default function Hero({ lang }) {
+  const content = t[lang].hero;
+
+  return (
+    <div className="relative h-screen w-full flex items-center justify-center overflow-hidden">
+      <div 
+        className="absolute inset-0 bg-hero-pattern bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: 'url("https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&q=80&w=2000")' }}
+      ></div>
+      
+      <div className="absolute inset-0 bg-gradient-to-b from-primary/60 via-primary/40 to-bg dark:to-darkbg"></div>
+      
+      <div className="absolute inset-0 opacity-10 dark:opacity-20" style={{ backgroundImage: 'linear-gradient(rgba(0, 229, 255, 0.2) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 229, 255, 0.2) 1px, transparent 1px)', backgroundSize: '40px 40px' }}></div>
+
+      <div className="relative z-10 text-center px-4 max-w-4xl mx-auto flex flex-col items-center">
+        <div className="inline-block px-4 py-1.5 mb-6 rounded-full border border-accent/50 bg-black/30 backdrop-blur-sm text-accent font-sans text-sm font-semibold tracking-wider uppercase">
+          {content.welcome}
+        </div>
+        
+        <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold text-white mb-6 drop-shadow-lg leading-tight">
+          Jogja<span className="text-accent">Verse</span>
+        </h1>
+        
+        <p className="text-lg md:text-2xl text-gray-200 font-sans font-light mb-10 max-w-2xl text-shadow">
+          {content.subtitle}
+        </p>
+        
+        <a href="#history" className="group relative inline-flex items-center justify-center px-8 py-4 font-sans font-bold text-black bg-accent rounded-full overflow-hidden transition-all hover:scale-105 hover:box-glow">
+          <div className="absolute inset-0 w-full h-full bg-gradient-to-r from-accent via-yellow-300 to-accent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+          <span className="relative z-10">{content.explore}</span>
+        </a>
+      </div>
+
+      <div className="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center animate-bounce">
+        <span className="text-white/70 text-xs uppercase tracking-widest mb-2 font-sans">{content.scroll}</span>
+        <a href="#history" className="text-white/80 hover:text-accent transition-colors">
+          <ChevronDown size={32} />
+        </a>
+      </div>
+    </div>
+  );
+}
