@@ -85,7 +85,7 @@ export const t = {
       techMode: 'Mode Teknologi'
     },
     hero: {
-      welcome: 'Selamat Datang di Kota Digital Nusantara',
+      welcome: 'Selamat Datang di Guide To Yogyakarta',
       subtitle: 'Gerbang Digital yang menyeimbangkan kekayaan warisan budaya dengan antarmuka teknologi futuristik.',
       explore: 'Jelajahi Kota',
       scroll: 'Gulir ke Bawah'
@@ -116,12 +116,12 @@ export const t = {
     map: {
       title: 'Peta Interaktif',
       subtitle: 'Pandu arah persimpangan tradisi dan inovasi digital di kelima kabupaten/kota.',
-      details: 'Jelajahi pusat pengembangan strategis dan landmark terkemuka yang menjadikan {name} sektor vital dalam infrastruktur Kota Digital Nusantara.',
+      details: 'Jelajahi pusat pengembangan strategis dan landmark terkemuka yang menjadikan {name} sektor vital dalam infrastruktur Guide To Yogyakarta.',
       button: 'Lihat Peta Detail {name}'
     },
     smartcity: {
       vision: 'Visi Masa Depan',
-      title: 'Kota Digital Nusantara',
+      title: 'Guide To Yogyakarta',
       subtitle: 'Yogyakarta bertransformasi dengan cepat. Di luar candi dan keraton kunonya, ekosistem inovasi digital yang berkembang pesat sedang membangun kota pintar masa depan.',
       cards: [
         {
@@ -139,12 +139,12 @@ export const t = {
       ]
     },
     footer: {
-      desc: 'Alami harmoni budaya Mataram kuno dan inovasi digital mutakhir di Kota Digital Nusantara.',
+      desc: 'Alami harmoni budaya Mataram kuno dan inovasi digital mutakhir di Guide To Yogyakarta.',
       explore: 'Jelajahi',
       resourcesTitle: 'Sumber Daya',
       resources: ['Dinas Pariwisata', 'Unduh Aplikasi JSS', 'Imbauan Perjalanan', 'Panduan Nomaden Digital'],
       contact: 'Kontak',
-      rights: '© 2026 Kota Digital Nusantara. Hak Cipta Dilindungi.',
+      rights: '© 2026 Guide To Yogyakarta. Hak Cipta Dilindungi.',
       privacy: 'Kebijakan Privasi',
       tos: 'Syarat & Ketentuan'
     }
