@@ -1,6 +1,7 @@
 import React from 'react';
 import { Smartphone, ShieldCheck, Leaf } from 'lucide-react';
 import { t } from '../locales';
+import AnimatedSection from './AnimatedSection';
 
 export default function SmartCity({ lang }) {
   const content = t[lang].smartcity;
@@ -14,7 +15,7 @@ export default function SmartCity({ lang }) {
       <div className="absolute -bottom-40 -left-40 w-[600px] h-[600px] bg-accent rounded-full mix-blend-screen filter blur-[150px] opacity-15 dark:opacity-5 pointer-events-none animate-pulse duration-7000"></div>
 
       <div className="max-w-7xl mx-auto px-4 relative z-10">
-        <div className="text-center mb-16 relative">
+        <AnimatedSection animation="fade-down" className="text-center mb-16 relative">
           <div className="inline-flex items-center gap-2 mb-6 px-5 py-2 rounded-full border border-tech/30 bg-tech/5 backdrop-blur-md text-tech font-sans text-sm font-bold tracking-widest uppercase box-glow cursor-default">
             <span className="w-2 h-2 rounded-full bg-tech animate-ping"></span>
             {content.vision}
@@ -23,12 +24,14 @@ export default function SmartCity({ lang }) {
           <p className="mt-4 text-gray-300 font-sans max-w-3xl mx-auto text-lg md:text-xl leading-relaxed">
             {content.subtitle}
           </p>
-        </div>
+        </AnimatedSection>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 relative">
           {initiatives.map((item, index) => (
-            <div 
+            <AnimatedSection
               key={index} 
+              delay={index * 150}
+              animation="fade-up"
               className="group relative bg-white/5 dark:bg-[#151515]/80 backdrop-blur-xl p-10 rounded-[2.5rem] border border-white/10 dark:border-tech/20 hover:border-tech transition-all duration-500 hover:transform hover:-translate-y-4 hover:shadow-[0_20px_50px_rgba(0,229,255,0.15)] overflow-hidden"
             >
               <div className="absolute top-0 right-0 w-32 h-32 bg-tech/10 rounded-bl-full opacity-0 group-hover:opacity-100 transition-all duration-500 blur-2xl"></div>
@@ -44,7 +47,7 @@ export default function SmartCity({ lang }) {
               </p>
               
               <div className="absolute bottom-0 left-0 h-1.5 bg-gradient-to-r from-accent to-tech w-0 group-hover:w-full transition-all duration-700 ease-out"></div>
-            </div>
+            </AnimatedSection>
           ))}
         </div>
       </div>

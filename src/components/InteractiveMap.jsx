@@ -2,13 +2,12 @@ import React, { useState, useEffect } from 'react';
 import { regionsData } from '../data';
 import { t } from '../locales';
 import { Map, Zap, Cpu, Compass } from 'lucide-react';
+import AnimatedSection from './AnimatedSection';
 
 export default function InteractiveMap({ lang }) {
   const content = t[lang].map;
   const data = regionsData[lang];
   
-  // We keep track of the active region's ID instead of the object, 
-  // so it easily reflects translations on switch
   const [activeRegionId, setActiveRegionId] = useState(data[0].id);
 
   // When language changes, update the object based on the tracked ID
@@ -17,14 +16,14 @@ export default function InteractiveMap({ lang }) {
   return (
     <section className="py-24 bg-bg dark:bg-darkbg relative transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-4">
-        <div className="text-center mb-16">
+        <AnimatedSection animation="fade-down" className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary dark:text-gray-100 mb-4">{content.title}</h2>
           <div className="w-24 h-1 bg-tech mx-auto rounded-full box-glow"></div>
           <p className="mt-4 text-gray-600 dark:text-gray-400 font-sans max-w-2xl mx-auto">{content.subtitle}</p>
-        </div>
+        </AnimatedSection>
 
         <div className="flex flex-col lg:flex-row gap-12 items-center">
-          <div className="lg:w-3/5 w-full bg-white dark:bg-darkcard rounded-[3rem] p-8 shadow-xl border border-gray-100 dark:border-gray-800 relative overflow-hidden group">
+          <AnimatedSection animation="zoom-in" delay={100} className="lg:w-3/5 w-full bg-white dark:bg-darkcard rounded-[3rem] p-8 shadow-xl border border-gray-100 dark:border-gray-800 relative overflow-hidden group">
             <div className="absolute inset-0 opacity-5 dark:opacity-10 pointer-events-none" style={{ backgroundImage: 'linear-gradient(#00E5FF 1px, transparent 1px), linear-gradient(90deg, #00E5FF 1px, transparent 1px)', backgroundSize: '20px 20px' }}></div>
             
             <div className="relative aspect-square md:aspect-[4/3] w-full grid grid-cols-3 grid-rows-3 gap-3 md:gap-4 p-4 z-10 transition-all duration-300">
@@ -85,9 +84,9 @@ export default function InteractiveMap({ lang }) {
                 <span className="relative z-10 text-white drop-shadow-md">Bantul</span>
               </button>
             </div>
-          </div>
+          </AnimatedSection>
 
-          <div className="lg:w-2/5 w-full flex flex-col animate-in fade-in slide-in-from-right-8 duration-500" key={activeRegion.id}>
+          <AnimatedSection animation="fade-left" delay={300} className="lg:w-2/5 w-full flex flex-col" key={activeRegion.id}>
             <div className="flex items-center gap-3 mb-6">
               <div className="p-3 bg-primary dark:bg-tech/20 rounded-xl text-accent dark:text-tech">
                 <Map size={32} />
@@ -120,7 +119,7 @@ export default function InteractiveMap({ lang }) {
             >
               {content.button.replace('{name}', activeRegion.name)}
             </a>
-          </div>
+          </AnimatedSection>
         </div>
       </div>
     </section>

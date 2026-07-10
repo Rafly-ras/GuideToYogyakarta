@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { culinaryData } from '../data';
 import { t } from '../locales';
 import { Heart } from 'lucide-react';
+import AnimatedSection from './AnimatedSection';
 
 export default function CulinaryShowcase({ lang }) {
   const data = culinaryData[lang];
@@ -32,15 +33,15 @@ export default function CulinaryShowcase({ lang }) {
   return (
     <section id="culinary" className="py-24 bg-bg dark:bg-darkbg relative transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-4">
-        <div className="text-center mb-16">
+        <AnimatedSection animation="fade-down" className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary dark:text-gray-100 mb-4">{content.title}</h2>
           <div className="w-24 h-1 bg-accent mx-auto rounded-full"></div>
           <p className="mt-4 text-gray-600 dark:text-gray-400 font-sans max-w-2xl mx-auto">{content.subtitle}</p>
-        </div>
+        </AnimatedSection>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {data.map((food) => (
-            <div key={food.id} className="group bg-white dark:bg-darkcard rounded-3xl overflow-hidden shadow-lg border border-gray-100 dark:border-gray-800 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+          {data.map((food, index) => (
+            <AnimatedSection key={food.id} delay={index * 150} animation="fade-up" className="group bg-white dark:bg-darkcard rounded-3xl overflow-hidden shadow-lg border border-gray-100 dark:border-gray-800 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
               <div className="h-48 overflow-hidden relative">
                 <img 
                   src={food.img} 
@@ -74,7 +75,7 @@ export default function CulinaryShowcase({ lang }) {
                   </button>
                 </div>
               </div>
-            </div>
+            </AnimatedSection>
           ))}
         </div>
       </div>

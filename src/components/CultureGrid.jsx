@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { cultureData } from '../data';
 import { t } from '../locales';
+import AnimatedSection from './AnimatedSection';
 import { ExternalLink, X } from 'lucide-react';
 
 export default function CultureGrid({ lang }) {
@@ -12,16 +13,18 @@ export default function CultureGrid({ lang }) {
   return (
     <section id="culture" className="py-24 bg-white dark:bg-[#181818] relative transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-4">
-        <div className="text-center mb-16">
+        <AnimatedSection animation="fade-down" className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary dark:text-gray-100 mb-4">{content.title}</h2>
           <div className="w-24 h-1 bg-accent mx-auto rounded-full"></div>
           <p className="mt-4 text-gray-600 dark:text-gray-400 font-sans max-w-2xl mx-auto">{content.subtitle}</p>
-        </div>
+        </AnimatedSection>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {data.map((culture, index) => (
-            <div 
-              key={culture.id} 
+            <AnimatedSection 
+              key={culture.id}
+              delay={index * 150}
+              animation="zoom-in"
               className="group relative overflow-hidden rounded-2xl shadow-lg cursor-pointer bg-black"
               onClick={() => setActiveModal(culture)}
             >
@@ -41,10 +44,12 @@ export default function CultureGrid({ lang }) {
                   <ExternalLink size={16} />
                 </div>
               </div>
-            </div>
+            </AnimatedSection>
           ))}
         </div>
       </div>
+
+      {/* Modal is completely standalone so it won't be subject to scroll hiding if scrolled past */}
 
       {activeModal && (
         <div className="fixed inset-0 z-[100] flex items-center justify-center px-4">

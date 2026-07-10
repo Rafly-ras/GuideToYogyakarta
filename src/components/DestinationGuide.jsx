@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { destinationsData } from '../data';
 import { t } from '../locales';
 import { MapPin, X } from 'lucide-react';
+import AnimatedSection from './AnimatedSection';
 
 export default function DestinationGuide({ lang }) {
   const content = t[lang].destinations;
@@ -25,7 +26,7 @@ export default function DestinationGuide({ lang }) {
   return (
     <section id="destinations" className="py-24 bg-white dark:bg-[#181818] relative transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-4">
-        <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+        <AnimatedSection animation="fade-down" className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
           <div>
             <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary dark:text-gray-100 mb-4">{content.title}</h2>
             <div className="w-24 h-1 bg-accent rounded-full"></div>
@@ -47,14 +48,16 @@ export default function DestinationGuide({ lang }) {
               </button>
             ))}
           </div>
-        </div>
+        </AnimatedSection>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {filteredDestinations.map(dest => (
-            <div 
+          {filteredDestinations.map((dest, index) => (
+            <AnimatedSection 
               key={dest.id}
+              delay={index * 150}
+              animation="fade-up"
               onClick={() => setActiveModal(dest)}
-              className="group relative rounded-3xl overflow-hidden shadow-md cursor-pointer animate-in fade-in slide-in-from-bottom-4 duration-500"
+              className="group relative rounded-3xl overflow-hidden shadow-md cursor-pointer duration-500"
             >
               <div className="aspect-[4/3] overflow-hidden">
                 <img 
@@ -77,7 +80,7 @@ export default function DestinationGuide({ lang }) {
               </div>
               
               <div className="absolute bottom-0 left-0 h-1 bg-accent dark:bg-tech w-0 group-hover:w-full transition-all duration-500"></div>
-            </div>
+            </AnimatedSection>
           ))}
         </div>
         
