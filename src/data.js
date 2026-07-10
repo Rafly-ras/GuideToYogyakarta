@@ -30,16 +30,16 @@ export const cultureData = {
 
 export const culinaryData = {
   EN: [
-    { id: "gudeg", name: "Gudeg", description: "Slow-cooked young jackfruit with palm sugar and coconut milk.", tags: ["Sweet", "Traditional"], img: "https://images.unsplash.com/photo-1541592102-8162b23c2232?auto=format&fit=crop&q=80&w=800" },
-    { id: "bakpia", name: "Bakpia Pathok", description: "A sweet pastry filled with mung bean paste, perfect with tea.", tags: ["Sweet", "Snack"], img: "https://images.unsplash.com/photo-1563804443180-5fb2634e2c98?auto=format&fit=crop&q=80&w=800" },
-    { id: "sate", name: "Sate Klatak", description: "Unique goat satay skewered on iron bicycle spokes for even roasting.", tags: ["Savory", "Unique"], img: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&q=80&w=800" },
-    { id: "kopi", name: "Kopi Joss", description: "Black coffee served with a piece of burning charcoal inside the glass.", tags: ["Bitter", "Unique"], img: "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&q=80&w=800" }
+    { id: "gudeg", name: "Gudeg", description: "Slow-cooked young jackfruit with palm sugar and coconut milk.", tags: ["Sweet", "Traditional"], img: "/images/culinary_gudeg.png" },
+    { id: "bakpia", name: "Bakpia Pathok", description: "A sweet pastry filled with mung bean paste, perfect with tea.", tags: ["Sweet", "Snack"], img: "/images/culinary_bakpia.png" },
+    { id: "sate", name: "Sate Klatak", description: "Unique goat satay skewered on iron bicycle spokes for even roasting.", tags: ["Savory", "Unique"], img: "/images/culinary_sate.png" },
+    { id: "kopi", name: "Kopi Joss", description: "Black coffee served with a piece of burning charcoal inside the glass.", tags: ["Bitter", "Unique"], img: "/images/culinary_kopi.png" }
   ],
   ID: [
-    { id: "gudeg", name: "Gudeg", description: "Nangka muda yang dimasak lambat dengan gula aren dan santan tebal.", tags: ["Manis", "Tradisional"], img: "https://images.unsplash.com/photo-1541592102-8162b23c2232?auto=format&fit=crop&q=80&w=800" },
-    { id: "bakpia", name: "Bakpia Pathok", description: "Kue manis berisi kacang hijau yang cocok dinikmati dengan teh.", tags: ["Manis", "Cemilan"], img: "https://images.unsplash.com/photo-1563804443180-5fb2634e2c98?auto=format&fit=crop&q=80&w=800" },
-    { id: "sate", name: "Sate Klatak", description: "Sate kambing unik yang ditusuk dengan ruji sepeda besi agar matang merata.", tags: ["Gurih", "Unik"], img: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&q=80&w=800" },
-    { id: "kopi", name: "Kopi Joss", description: "Kopi hitam yang disajikan dengan arang panas membara di dalam gelasnya.", tags: ["Pahit", "Unik"], img: "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&q=80&w=800" }
+    { id: "gudeg", name: "Gudeg", description: "Nangka muda yang dimasak lambat dengan gula aren dan santan tebal.", tags: ["Manis", "Tradisional"], img: "/images/culinary_gudeg.png" },
+    { id: "bakpia", name: "Bakpia Pathok", description: "Kue manis berisi kacang hijau yang cocok dinikmati dengan teh.", tags: ["Manis", "Cemilan"], img: "/images/culinary_bakpia.png" },
+    { id: "sate", name: "Sate Klatak", description: "Sate kambing unik yang ditusuk dengan ruji sepeda besi agar matang merata.", tags: ["Gurih", "Unik"], img: "/images/culinary_sate.png" },
+    { id: "kopi", name: "Kopi Joss", description: "Kopi hitam yang disajikan dengan arang panas membara di dalam gelasnya.", tags: ["Pahit", "Unik"], img: "/images/culinary_kopi.png" }
   ]
 };
 
