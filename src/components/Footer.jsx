@@ -13,7 +13,7 @@ export default function Footer({ lang }) {
       <div className="max-w-7xl mx-auto px-4 relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
           
-          <div className="md:col-span-1 border-r border-white/10 dark:border-tech/10 pr-6">
+          <div className="md:col-span-2 border-r border-white/10 dark:border-tech/10 pr-6">
             <div className="flex items-center gap-2 mb-6">
               <div className="w-8 h-8 rounded-full bg-accent flex items-center justify-center text-primary font-serif font-bold text-lg dark:bg-tech dark:text-black">
                 JV
@@ -48,15 +48,6 @@ export default function Footer({ lang }) {
           </div>
 
           <div className="md:col-span-1">
-            <h4 className="text-lg font-serif font-bold text-white mb-6 uppercase tracking-wider">{content.resourcesTitle}</h4>
-            <ul className="space-y-3 font-sans text-gray-400">
-              {content.resources.map(res => (
-                <li key={res}><a href="#" className="hover:text-accent dark:hover:text-tech transition-colors">{res}</a></li>
-              ))}
-            </ul>
-          </div>
-
-          <div className="md:col-span-1">
             <h4 className="text-lg font-serif font-bold text-white mb-6 uppercase tracking-wider">{content.contact}</h4>
             <ul className="space-y-4 font-sans text-gray-400">
               <li className="flex items-start gap-3">
@@ -65,11 +56,11 @@ export default function Footer({ lang }) {
               </li>
               <li className="flex items-center gap-3">
                 <Phone size={18} className="text-accent dark:text-tech shrink-0" />
-                <span className="text-sm">+88289285557</span>
+                <a href="https://wa.me/88289285557" target="_blank" rel="noopener noreferrer" className="text-sm hover:text-accent dark:hover:text-tech transition-colors">+88289285557</a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={18} className="text-accent dark:text-tech shrink-0" />
-                <span className="text-sm">adityarafly504@gmail.com</span>
+                <a href="mailto:adityarafly504@gmail.com" className="text-sm hover:text-accent dark:hover:text-tech transition-colors">adityarafly504@gmail.com</a>
               </li>
             </ul>
           </div>
