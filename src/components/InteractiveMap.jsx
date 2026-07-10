@@ -32,7 +32,7 @@ export default function InteractiveMap({ lang }) {
               <button 
                 onClick={() => setActiveRegionId('sleman')}
                 style={{ backgroundImage: `url(${data.find(r => r.id === 'sleman').img})` }}
-                className={`group relative overflow-hidden bg-cover bg-center col-span-3 row-span-1 rounded-3xl flex flex-col items-center justify-end pb-6 font-serif font-bold text-xl md:text-2xl transition-all duration-300
+                className={`group relative overflow-hidden bg-cover bg-center col-span-3 row-span-1 rounded-3xl flex flex-col items-center justify-end pb-4 md:pb-6 font-serif font-bold text-lg sm:text-xl md:text-2xl transition-all duration-300
                   ${activeRegion.id === 'sleman' ? 'border-2 border-accent dark:border-tech box-glow scale-[1.02] z-10' : 'hover:scale-[1.02]'}`}
               >
                 <div className={`absolute inset-0 transition-colors ${activeRegion.id === 'sleman' ? 'bg-primary/40 dark:bg-black/40' : 'bg-black/60 group-hover:bg-black/40'}`}></div>
@@ -43,7 +43,7 @@ export default function InteractiveMap({ lang }) {
               <button 
                 onClick={() => setActiveRegionId('kulonprogo')}
                 style={{ backgroundImage: `url(${data.find(r => r.id === 'kulonprogo').img})` }}
-                className={`group relative overflow-hidden bg-cover bg-center col-span-1 row-span-1 rounded-3xl flex flex-col items-center justify-end pb-6 font-serif font-bold text-lg md:text-xl transition-all duration-300
+                className={`group relative overflow-hidden bg-cover bg-center col-span-1 row-span-1 rounded-3xl flex flex-col items-center justify-end pb-2 md:pb-6 font-serif font-bold text-sm sm:text-lg md:text-xl transition-all duration-300
                   ${activeRegion.id === 'kulonprogo' ? 'border-2 border-accent dark:border-tech box-glow scale-[1.02] z-10' : 'hover:scale-[1.02]'}`}
               >
                 <div className={`absolute inset-0 transition-colors ${activeRegion.id === 'kulonprogo' ? 'bg-primary/40 dark:bg-black/40' : 'bg-black/60 group-hover:bg-black/40'}`}></div>
@@ -54,7 +54,7 @@ export default function InteractiveMap({ lang }) {
               <button 
                 onClick={() => setActiveRegionId('kota')}
                 style={{ backgroundImage: `url(${data.find(r => r.id === 'kota').img})` }}
-                className={`group relative overflow-hidden bg-cover bg-center col-span-1 row-span-1 border-4 border-dashed rounded-full flex flex-col items-center justify-end pb-6 font-serif font-bold text-xl md:text-2xl transition-all duration-300
+                className={`group relative overflow-hidden bg-cover bg-center col-span-1 row-span-1 border-4 border-dashed rounded-full flex flex-col items-center justify-center font-serif font-bold text-sm sm:text-xl md:text-2xl transition-all duration-300
                   ${activeRegion.id === 'kota' ? 'border-accent dark:border-tech z-10' : 'border-gray-500 hover:scale-105'}`}
               >
                 <div className={`absolute inset-0 transition-colors ${activeRegion.id === 'kota' ? 'bg-primary/40 dark:bg-black/40' : 'bg-black/60 group-hover:bg-black/40'}`}></div>
@@ -66,7 +66,7 @@ export default function InteractiveMap({ lang }) {
               <button 
                 onClick={() => setActiveRegionId('gunungkidul')}
                 style={{ backgroundImage: `url(${data.find(r => r.id === 'gunungkidul').img})` }}
-                className={`group relative overflow-hidden bg-cover bg-center col-span-1 row-span-2 rounded-3xl flex flex-col items-center justify-end pb-6 font-serif font-bold text-lg md:text-xl transition-all duration-300
+                className={`group relative overflow-hidden bg-cover bg-center col-span-1 row-span-2 rounded-3xl flex flex-col items-center justify-end pb-4 md:pb-6 font-serif font-bold text-xs sm:text-lg md:text-xl transition-all duration-300
                   ${activeRegion.id === 'gunungkidul' ? 'border-2 border-accent dark:border-tech box-glow scale-[1.02] z-10' : 'hover:scale-[1.02]'}`}
               >
                 <div className={`absolute inset-0 transition-colors ${activeRegion.id === 'gunungkidul' ? 'bg-primary/40 dark:bg-black/40' : 'bg-black/60 group-hover:bg-black/40'}`}></div>
@@ -77,7 +77,7 @@ export default function InteractiveMap({ lang }) {
               <button 
                 onClick={() => setActiveRegionId('bantul')}
                 style={{ backgroundImage: `url(${data.find(r => r.id === 'bantul').img})` }}
-                className={`group relative overflow-hidden bg-cover bg-center col-span-2 row-span-1 rounded-3xl flex flex-col items-center justify-end pb-6 font-serif font-bold text-xl md:text-2xl transition-all duration-300
+                className={`group relative overflow-hidden bg-cover bg-center col-span-2 row-span-1 rounded-3xl flex flex-col items-center justify-center pt-2 md:pt-6 font-serif font-bold text-lg md:text-2xl transition-all duration-300
                   ${activeRegion.id === 'bantul' ? 'border-2 border-accent dark:border-tech box-glow scale-[1.02] z-10' : 'hover:scale-[1.02]'}`}
               >
                 <div className={`absolute inset-0 transition-colors ${activeRegion.id === 'bantul' ? 'bg-primary/40 dark:bg-black/40' : 'bg-black/60 group-hover:bg-black/40'}`}></div>
