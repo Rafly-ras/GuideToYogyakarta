@@ -43,7 +43,7 @@ function App() {
     <>
       {showLoading && <LoadingScreen isFading={isFading} />}
       
-      <div className={`min-h-screen font-sans ${darkMode ? 'dark' : ''} ${showLoading ? 'h-screen overflow-hidden' : ''}`}>
+      <div className={`min-h-screen font-sans overflow-x-hidden w-full ${darkMode ? 'dark' : ''} ${showLoading ? 'h-screen overflow-hidden' : ''}`}>
         <Navbar darkMode={darkMode} setDarkMode={setDarkMode} lang={lang} setLang={setLang} />
         
         <main>

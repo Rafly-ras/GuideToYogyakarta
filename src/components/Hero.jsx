@@ -21,8 +21,8 @@ export default function Hero({ lang }) {
           {content.welcome}
         </div>
         
-        <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold text-white mb-6 drop-shadow-lg leading-tight">
-          Jogja<span className="text-accent">Verse</span>
+        <h1 className="text-4xl md:text-6xl lg:text-8xl font-serif font-bold text-white mb-6 drop-shadow-lg leading-tight">
+          Guide To <span className="text-accent">Yogyakarta</span>
         </h1>
         
         <p className="text-lg md:text-2xl text-gray-200 font-sans font-light mb-10 max-w-2xl text-shadow">
