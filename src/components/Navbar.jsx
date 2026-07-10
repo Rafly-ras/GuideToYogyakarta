@@ -114,7 +114,7 @@ export default function Navbar({ darkMode, setDarkMode, lang, setLang, activeTab
                 <Globe size={20} /> {lang}
               </button>
               <button onClick={() => setDarkMode(!darkMode)} className="flex items-center gap-2 p-2 bg-gray-100 dark:bg-gray-800 rounded-lg text-primary dark:text-tech transition-colors">
-                {darkMode ? <><Sun size={20} /> {navTranslations.lightMode}</> : <><Moon size={20} /> {navTranslations.techMode}</>}
+                {darkMode ? <><Sun size={20} /> {navTranslations.lightMode}</> : <><Moon size={20} /> {navTranslations.darkMode}</>}
               </button>
             </div>
           </div>

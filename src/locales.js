@@ -8,7 +8,7 @@ export const t = {
       destinations: 'Destinations',
       smartCity: 'Smart City',
       lightMode: 'Light Mode',
-      techMode: 'Light Mode'
+      darkMode: 'Dark Mode'
     },
     hero: {
       welcome: 'Welcome to Guide To Yogyakarta',
@@ -84,7 +84,7 @@ export const t = {
       destinations: 'Destinasi',
       smartCity: 'Kota Pintar',
       lightMode: 'Mode Terang',
-      techMode: 'Mode Teknologi'
+      darkMode: 'Mode Gelap'
     },
     hero: {
       welcome: 'Selamat Datang di Guide To Yogyakarta',
